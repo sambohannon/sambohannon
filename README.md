@@ -1,6 +1,6 @@
 # Sam Bohannon
 
-Software engineer in the eastern US who cares about open source and privacy.
+Software engineer in the eastern US who cares about open source, privacy, and fair access.
 
 **Mostly:** Python (FastAPI) · C# / .NET · Azure · React / TypeScript
 

@@ -1,4 +1,9 @@
-# westclox ⭐
+# Sam Bohannon
 
-Hi! I'm a software engineer from the eastern US focused on open source and privacy.
-I enjoy any language that gets the job done but I prefer **Python** and **C# .NET**
+Software engineer in the eastern US who cares about open source and privacy.
+
+**Mostly:** Python (FastAPI) · C# / .NET · Azure · React / TypeScript
+
+## Projects
+
+- [cat-s22-flip-toolkit](https://github.com/sambohannon/cat-s22-flip-toolkit): backup, firmware verification and guided rooting for the CAT S22 Flip
